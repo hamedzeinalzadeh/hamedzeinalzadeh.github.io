@@ -1,8 +1,8 @@
 ---
 layout: default
 ---
-<div class="post-container">
-    <div class="post">
-        {{ content }}
-    </div>
-</div>
+<header class="page-heading">
+  <h1>{{ page.title | escape }}</h1>
+  {% if page.lead %}<p class="intro-copy">{{ page.lead | escape }}</p>{% endif %}
+</header>
+{{ content }}

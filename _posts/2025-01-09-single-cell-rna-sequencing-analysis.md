@@ -3,6 +3,7 @@ layout: post
 title:  "Single-Cell RNA Sequencing Analysis"
 date:   2025-01-09 10:00:00 +0000
 categories: Bioinformatics
+description: An introduction to studying gene expression in individual cells, with a focus on preprocessing and clustering.
 ---
 
 
@@ -18,6 +19,7 @@ Single-cell RNA sequencing (scRNA-seq) is a groundbreaking technique in molecula
 
 ### **Advancements in the Field**
 The field of scRNA-seq is rapidly evolving. New methods and technologies are continually being developed to enhance:
+
 - **Sensitivity**: Capturing low-abundance transcripts more effectively.
 - **Throughput**: Analyzing thousands or even millions of cells in a single experiment.
 - **Multimodal Analysis**: Integrating additional molecular features like chromatin accessibility or protein levels alongside gene expression.
